@@ -1,0 +1,8 @@
+streamlit>=1.50.0
+openai>=2.0.0
+pinecone>=7.0.0
+tiktoken>=0.5.0
+
+# openai>=3.65.0
+# streamlit>=1.68.0
+# Pinecone>=10.3.0
